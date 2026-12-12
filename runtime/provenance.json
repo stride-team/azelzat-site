@@ -1,0 +1,24 @@
+{
+  "source": "public.ecr.aws/docker/library/nginx:1.30.9-alpine",
+  "indexDigest": "sha256:f4d899d80aace5e118306956588eb256be0a1bcac97058d98e4788cd1c9082d5",
+  "upstream": "https://github.com/nginx/docker-nginx",
+  "extraction": "verified OCI platform manifests and layer digests; flattened overlay with OCI whiteouts; gzip compressed",
+  "platforms": [
+    {
+      "os": "linux",
+      "architecture": "amd64",
+      "image": "sha256:e34b30a4e3653605a212b827a52133b54fb40b187547e5899ecd5f0cbe5f9e90",
+      "artifact": "nginx-rootfs-amd64.tar.gz",
+      "sha256": "8ab21e58d21771715b0d193fe4b6e7411787215898837e386ae1592d45b0e22c",
+      "bytes": 25913055
+    },
+    {
+      "os": "linux",
+      "architecture": "arm64",
+      "image": "sha256:5cb308c346c6d2bea51b7d4b71c2a60833d97925e5460a9eb18d656016aa9559",
+      "artifact": "nginx-rootfs-arm64.tar.gz",
+      "sha256": "2816d90ecb1f4cd0f914cb17ff50b905ec8b050fe561713bb5cb190bcb05d1b5",
+      "bytes": 25659303
+    }
+  ]
+}
