@@ -1,6 +1,6 @@
 FROM scratch
-ARG TARGETARCH=amd64
-ADD runtime/nginx-rootfs-${TARGETARCH}.tar.gz /
+ARG TARGETARCH
+ADD runtime/nginx-rootfs-${TARGETARCH:-amd64}.tar.gz /
 LABEL org.opencontainers.image.base.name="public.ecr.aws/docker/library/nginx:1.30.9-alpine"
 LABEL org.opencontainers.image.base.digest="sha256:f4d899d80aace5e118306956588eb256be0a1bcac97058d98e4788cd1c9082d5"
 WORKDIR /srv/azelzat
