@@ -1,5 +1,5 @@
 :HL["/_next/static/chunks/0_fn54-o49oia.css","style"]
-:HL["/_next/static/chunks/20f57_n-71-5a.css","style"]
+:HL["/_next/static/chunks/2e6i_zp0udny0.css","style"]
 :HL["/_next/static/chunks/40u7tltbgaifc.css","style"]
 :HC["/",""]
 :HL["/_next/static/chunks/1j9214nyejbwn.css","style"]
@@ -7,4 +7,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"himchistka","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"uslugi","h":262240,"c":"$Q2"}]]
-0:{"b":"H1qWgJDeqpHk0XOSCY5N1","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"kk0gPcXya1XUmNaq-zKNY","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/0_fn54-o49oia.css","style"]
+:HL["/_next/static/chunks/2e6i_zp0udny0.css","style"]
+:HL["/_next/static/chunks/40u7tltbgaifc.css","style"]
+:HC["/",""]
+:HL["/_next/static/chunks/1pe61jt00w07h.css","style"]
+:HL["/_next/static/chunks/0upglxxr34ug9.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"produktsiya","h":96,"c":"$Q2"}]]
+0:{"b":"kk0gPcXya1XUmNaq-zKNY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
