@@ -1,10 +1,10 @@
 :HL["/_next/static/chunks/0_fn54-o49oia.css","style"]
 :HL["/_next/static/chunks/0nyaksvr6467t.css","style"]
-:HL["/_next/static/chunks/0bzq1nw-r1sny.css","style"]
+:HL["/_next/static/chunks/1sm-6u6hq49jq.css","style"]
 :HC["/",""]
 :HL["/_next/static/chunks/1j9214nyejbwn.css","style"]
 :HL["/_next/static/chunks/0upglxxr34ug9.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"remont-odezhdy","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"uslugi","h":262240,"c":"$Q2"}]]
-0:{"b":"zU-6h4zGBuS1ULu_1VX7W","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"r7LeXImbU8jHpBT-aJx8h","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
